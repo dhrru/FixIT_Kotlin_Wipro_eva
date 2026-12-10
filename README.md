@@ -51,6 +51,8 @@ Departments
 🛡️	Security
 🔧	General Maintenance
 
+ScreenShot
+<img width="352" height="756" alt="image" src="https://github.com/user-attachments/assets/f2cef1e5-c8ff-4b24-8e2d-68efbf6247b9" />
 
 
 🧱 Tech Stack
