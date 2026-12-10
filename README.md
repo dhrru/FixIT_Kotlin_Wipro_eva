@@ -59,14 +59,15 @@ ScreenShot
 
 
 🧱 Tech Stack
-Layer	Technology
-Language	Kotlin
-UI	Jetpack Compose + Material 3
-Navigation	Navigation Compose
-Database	Room (with KSP)
+
+Layer			Technology
+Language		Kotlin
+UI				Jetpack Compose + Material 3
+Navigation		Navigation Compose
+Database		Room (with KSP)
 Architecture	MVVM (ViewModel + Repository + Kotlin Flow / StateFlow)
-Build	Gradle (Kotlin DSL), Android Gradle Plugin 8.5
-IDE	Android Studio
+Build			Gradle (Kotlin DSL), Android Gradle Plugin 8.5
+IDE				Android Studio
 
 🏗️ Architecture
 
