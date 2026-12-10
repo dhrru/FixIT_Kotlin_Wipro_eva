@@ -61,12 +61,19 @@ ScreenShot
 🧱 Tech Stack
 
 Layer			Technology
+
 Language		Kotlin
+
 UI				Jetpack Compose + Material 3
+
 Navigation		Navigation Compose
+
 Database		Room (with KSP)
+
 Architecture	MVVM (ViewModel + Repository + Kotlin Flow / StateFlow)
+
 Build			Gradle (Kotlin DSL), Android Gradle Plugin 8.5
+
 IDE				Android Studio
 
 🏗️ Architecture
@@ -84,30 +91,6 @@ IDE				Android Studio
                                          │ Room: ComplaintDao │
                                          │ complaints · status_logs │
                                          └──────────────────┘
-
-
-
-
-Project Structure 
-
-app/src/main/java/com/fixit/app/
-├── MainActivity.kt              # Navigation graph
-├── data/
-│   ├── Models.kt                # Enums (Role, Status, Priority, Department) + entities
-│   ├── ComplaintDao.kt
-│   ├── AppDatabase.kt
-│   └── ComplaintRepository.kt
-├── viewmodel/
-│   └── FixItViewModel.kt        # Session, complaint streams, submit / advance status
-└── ui/
-    ├── Common.kt                # Shared components (cards, chips, top bar)
-    ├── theme/Theme.kt
-    └── screens/
-        ├── WelcomeScreen.kt
-        ├── ResidentScreens.kt   # Dashboard, Report an Issue, My Complaints
-        ├── StaffScreens.kt      # Staff Dashboard, Complaint Details
-        └── AdminScreens.kt      # Admin Dashboard, All Complaints, Department Overview
-
 
 
 Prerequisites
