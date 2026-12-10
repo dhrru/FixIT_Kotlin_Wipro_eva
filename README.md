@@ -62,19 +62,19 @@ ScreenShot
 
 Layer			Technology
 
-Language		Kotlin
+Language   ->		Kotlin
 
-UI				Jetpack Compose + Material 3
+UI			->	Jetpack Compose + Material 3
 
-Navigation		Navigation Compose
+Navigation	->	Navigation Compose
 
-Database		Room (with KSP)
+Database	->	Room (with KSP)
 
-Architecture	MVVM (ViewModel + Repository + Kotlin Flow / StateFlow)
+Architecture -> MVVM (ViewModel + Repository + Kotlin Flow / StateFlow)
 
-Build			Gradle (Kotlin DSL), Android Gradle Plugin 8.5
+Build	->	Gradle (Kotlin DSL), Android Gradle Plugin 8.5
 
-IDE				Android Studio
+IDE			->	Android Studio
 
 🏗️ Architecture
 
